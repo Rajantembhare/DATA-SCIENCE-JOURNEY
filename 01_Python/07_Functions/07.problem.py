@@ -1,4 +1,4 @@
-# 5. Factorial function
+# 7. Factorial function
 def factorial(n):
     fact = 1
     for i in range(1, n+1):

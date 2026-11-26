@@ -1,4 +1,4 @@
-# 3. Function with default parameter
+# 5. Function with default parameter
 def greet_user(name="Guest"):
     print("Hello,", name)
 greet_user("Rajan")

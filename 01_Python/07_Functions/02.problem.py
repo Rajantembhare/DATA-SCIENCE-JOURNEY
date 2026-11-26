@@ -1,3 +1,4 @@
+# count the number of vowels code by using functions
 def count_vowels(s):
     vowels = "aeiouAEIOU"   # include both lowercase and uppercase
     count = 0
@@ -9,6 +10,8 @@ def count_vowels(s):
 # Example usage
 text = "Python Programming"
 print("Number of vowels:", count_vowels(text))
+
+
 
     
     

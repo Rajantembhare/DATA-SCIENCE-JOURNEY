@@ -31,4 +31,6 @@ if a<b:#Logical value
 else:
     print("a is greater value")
     
+    #etc 
+    
  

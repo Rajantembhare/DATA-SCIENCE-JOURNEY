@@ -1,3 +1,4 @@
+# to create the the table and extract the coloumn by print(df.columns)
 import pandas as pd
 data={
     "city":["nagpur","bhandara","pune","mumbai","bhopal","akola"],

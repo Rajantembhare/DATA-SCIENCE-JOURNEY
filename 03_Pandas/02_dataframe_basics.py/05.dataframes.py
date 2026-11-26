@@ -1,4 +1,4 @@
-# 
+# we can use the df.head() to print the first five rows
 
 import pandas    as pd
 data={

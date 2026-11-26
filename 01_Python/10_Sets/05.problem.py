@@ -1,4 +1,4 @@
-fruits = {"apple", "banana", "mango", "apple"}  # duplicate "apple" will be removed
+fruits = {"apple", "banana", "mango", "apple"}   
 print("Fruits Set:", fruits)
 # 5. Union of sets
 set1 = {1, 2, 3}

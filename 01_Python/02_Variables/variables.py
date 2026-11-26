@@ -15,6 +15,7 @@ print(a)# we can also change the data from one variable to another variable ,it 
 a=15
 b=35
 c=a+b
-print(c)
+print(c)# we can also used to solving all the operations whether it is easy or hard operations
 sum=c+a
-print(sum)
+print(sum)# we can also perform the simple calculation of the variable to variable
+

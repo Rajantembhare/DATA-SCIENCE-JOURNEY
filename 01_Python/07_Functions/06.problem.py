@@ -1,4 +1,4 @@
-# 4. Function returning multiple values
+# 6. Function returning multiple values
 def calc(a, b):
     return a+b, a-b, a*b
 s, d, m = calc(10, 5)
